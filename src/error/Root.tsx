@@ -13,12 +13,12 @@ export default function RootError() {
         <Button
           variant="outline"
           onClick={() => navigate(-1)}
-          className="cursor-pointer  border-black/50 text-black px-4 py-2 rounded-md"
+          className="cursor-pointer px-4 py-2 rounded-md"
         >
           Go Back
         </Button>
         <Link to="/" viewTransition>
-          <Button className="cursor-pointer bg-black text-white px-4 py-2 rounded-md">
+          <Button className="cursor-pointer px-4 py-2 rounded-md">
             Take Me Home
           </Button>
         </Link>
